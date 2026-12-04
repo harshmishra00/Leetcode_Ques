@@ -1203,6 +1203,7 @@ I'll upload all leetcode questions i did recently
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/harshmishra00/Leetcode_Ques/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/harshmishra00/Leetcode_Ques/tree/master/0005-longest-palindromic-substring) |
+| [0006-zigzag-conversion](https://github.com/harshmishra00/Leetcode_Ques/tree/master/0006-zigzag-conversion) |
 | [0014-longest-common-prefix](https://github.com/harshmishra00/Leetcode_Ques/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/harshmishra00/Leetcode_Ques/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/harshmishra00/Leetcode_Ques/tree/master/0022-generate-parentheses) |
